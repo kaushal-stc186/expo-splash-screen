@@ -9,7 +9,6 @@
     "clean": "expo-module clean",
     "lint": "expo-module lint",
     "test": "expo-module test",
-    "prepare": "expo-module prepare",
     "prepublishOnly": "expo-module prepublishOnly",
     "expo-module": "expo-module"
   },
@@ -35,12 +34,6 @@
   "homepage": "https://docs.expo.dev/versions/latest/sdk/splash-screen/",
   "dependencies": {
     "@expo/prebuild-config": "^9.0.10"
-  },
-  "devDependencies": {
-    "expo-module-scripts": "^4.1.9"
-  },
-  "peerDependencies": {
-    "expo": "*"
   },
   "gitHead": "1c4a89b0c0adebb53ef84b4a6ac25864e4652917"
 }
