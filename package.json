@@ -35,5 +35,8 @@
   "dependencies": {
     "@expo/prebuild-config": "^9.0.10"
   },
+  "resolutions": {
+    "expo": "^53.0.0"
+  },
   "gitHead": "1c4a89b0c0adebb53ef84b4a6ac25864e4652917"
 }
